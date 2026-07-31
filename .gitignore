@@ -1,0 +1,15 @@
+# Node.js
+node_modules/
+dist/
+build/
+
+# JUCE & C++
+Builds/
+JuceLibraryCode/
+*.suo
+*.user
+*.ncb
+*.sdf
+*.opensdf
+*.DS_Store
+.idea/
