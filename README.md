@@ -1,5 +1,7 @@
 # GainPanController
 
+<img src="docs/GainPanController.gif" alt="GainPanController Demo" height="500">
+
 C++ / JUCE と WebView UI を用いて開発した、オーディオ信号の **Gain（音量）** と **Pan（左右定位）** を制御する VST3 プラグインです。
 
 オーディオプラグイン開発の最初のステップとして、DSP 処理とモダンな WebView UI の連携構成を検証する目的で制作しました。
